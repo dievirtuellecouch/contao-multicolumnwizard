@@ -1,0 +1,5 @@
+services:
+  Dvc\MultiColumnWizardBundle\EventListener\CreateWidgetListener:
+    tags:
+      - { name: kernel.event_listener, event: men-at-work.multi-column-wizard-bundle.create-widget, method: onCreateWidget, priority: 512 }
+
